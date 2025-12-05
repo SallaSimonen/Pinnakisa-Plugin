@@ -1,0 +1,287 @@
+.highlighted-row {
+    background-color: rgba(255, 166, 0, 0.411);
+}
+
+/* Lintupeli sivun css */
+.lintupeli-sivu {
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: rgba(255, 166, 0, 0.147);
+}
+
+.onnistumis-viesti {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    border-left: #28a745 solid 10px;
+    padding: 0.5em;
+}
+
+.virhe-viesti {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    border-left: #dc3545 solid 10px;
+    padding: 0.5em;
+}
+
+.lintupeli-lomake {
+    margin: 20px 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.lintupeli-lomake input[type="text"], input[type="date"] {
+    width: 48%;
+    padding: 2px 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font: calibri;
+    font-size: 18px;
+    color: #000000b2;
+
+}
+
+.lintupeli-lomake select{
+    width: 51%;
+    padding: 0.5em;
+    margin: 5px; 
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font: calibri;
+    font-size: 30px;
+    color: #000;
+    height: 100px !important;
+}
+
+.lintupeli-lomake .kylla {
+    padding-right: 1em;
+}
+
+/* Style the main Select2 container */
+.select2-container {
+    width: 300px;
+}
+
+.select2-selection {
+    color:#000;
+    font-size: 18px;
+    font: calibri;
+}
+
+/* Style the dropdown arrow */
+.select2-selection__arrow {
+    height: 100%; /* Match the height of the dropdown */
+}
+
+/* Style the dropdown menu */
+.select2-dropdown {
+    background-color: #fff; /* White background */
+    border: none; /* Light gray border */
+    border-radius: 4px; /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+}
+
+/* Style the dropdown options */
+.select2-results__option {
+    padding: 10px; /* Add padding to options */
+    color: #000000; /* Text color */
+    font-size: 1em; /* Font size */
+}
+
+/* Highlight the selected option */
+.select2-results__option--highlighted {
+    background-color: #f0f8ff; /* Light blue background */
+    color: #000; /* Text color */
+}
+
+
+.lintupeli-lomake input[type="submit"] {
+    height: 40px;
+    padding: 0 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: rgba(124, 69, 14, 0.818);
+    color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+
+.lintupeli-lomake input[type="submit"]:hover {
+    background-color: rgba(200, 200, 200, 1);
+}
+
+
+
+
+/*Tulostaulukon muokkaus*/
+.kilpailu-taulukko-div {
+    background-color: white;
+    padding: 0.5em;
+}
+/* Taulukon yleinen fonttikoko */
+.kilpailu-taulukko {
+    border-collapse: collapse;
+    color:#000000;
+}
+ 
+/* Otsikkosolujen fonttikoko */
+.kilpailu-taulukko th {
+    font-size: 18px;
+    padding: 5px;
+    background-color: rgba(255, 166, 0, 0.741); /* Taustaväri otsikoille */
+}
+
+.kilpailu-taulukko th:nth-child(3) {
+    width: 20px;
+}
+
+.kilpailu-taulukko th:nth-child(1) {
+    width: 10px;
+}
+ 
+/* Solujen fonttikoko */
+.kilpailu-taulukko td {
+    font-size: 18px;
+    padding: 5px;
+    background-color: rgba(255, 166, 0, 0.147);
+    text-align: left;
+}
+
+.joku {
+    width: 100%;
+    table-layout: auto;
+    border-collapse: collapse;
+    background-color: rgba(255, 166, 0, 0.147);
+}
+
+.joku th {
+    background-color: rgba(255, 166, 0, 0.741); /* Taustaväri otsikoille */
+    color: #000000; /* Tekstin väri otsikoille */
+}
+
+.joku th, .joku td {
+    text-align: center;
+    padding: 5px;
+    font-size: 18px;
+    word-wrap: normal;
+    word-break: normal;
+    white-space: nowrap;
+}
+
+
+.joku td:nth-child(1), .joku td:nth-child(2), .joku td:nth-child(4) {
+    text-align: left;
+}
+
+.joku td:nth-child(2), .joku td:nth-child(4) {
+    white-space: normal;
+}
+
+/* Yleinen tyyli kilpailulaatikoille */
+.kilpailu-box {
+    border-bottom: rgba(255, 166, 0, 0.741) solid 5px;
+    border-top: rgba(255, 166, 0, 0.741) solid 5px;
+    padding: 15px;
+    background-color: rgb(255, 251, 243); /* Läpinäkyvä tausta */
+}
+ 
+/* Otsikon tyyli */
+.kilpailu-box h3 {
+    margin-top: 0;
+    color: #000000;
+}
+
+
+
+ 
+/* Nappien kontaineri */
+.button-group {
+    display: inline-flex;
+    gap: 10px;
+    align-items: stretch;
+}
+ 
+/* Yleinen tyyli napeille */
+.button-group button,
+.button-group input[type="submit"] {
+    height: 40px;
+    padding: 0 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+ 
+/* Näytä tulokset -napin tyyli */
+.button-group .button-secondary {
+    background-color: rgba(124, 69, 14, 0.818);
+    color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+
+.button-secondary {
+    background-color: rgba(124, 69, 14, 0.818);
+    color: #ffffff;
+    transition: background-color 0.3s ease;
+    height: 40px;
+    padding: 0 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.button-secondary:hover {
+    background-color: rgba(200, 200, 200, 1);
+}
+ 
+.button-group .button-secondary:hover {
+    background-color: rgba(200, 200, 200, 1);
+}
+ 
+/* Lisää lintuja -napin tyyli */
+.button-group .button-primary {
+    background-color: rgba(124, 69, 14, 0.818);
+    color: #fdf9f9;
+    transition: background-color 0.3s ease;
+}
+ 
+.button-group .button-primary:hover {
+    background-color: rgba(59, 102, 242, 0.832);
+}
+ 
+/* Poistu kilpailusta -napin tyyli */
+.button-group .button-danger {
+    background-color: rgba(124, 69, 14, 0.818);
+    color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+ 
+.button-group .button-danger:hover {
+    background-color: rgba(202, 0, 0, 0.714);
+}
+ 
+/* Osallistu -napin tyyli */
+.button-group .button-join {
+    background-color: rgba(124, 69, 14, 0.818);
+    color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+ 
+.button-group .button-join:hover {
+    background-color: rgba(70, 219, 70, 0.596);
+}
+
+
+h3 {
+    font-size: 25px;
+    
+}
+
+html {
+    scroll-behavior: smooth;
+}
